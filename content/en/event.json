@@ -1,0 +1,40 @@
+{
+  "title": "AI & Complexity",
+  "bannerTitle": "AI & Complexity Workshop",
+  "description": "AI in research, language models as cognitive tools and simulations of collective behaviour.",
+  "status": "Provisional programme",
+  "venue": "Venue to be confirmed",
+  "navigation": {
+    "home": "Home",
+    "program": "Provisional programme",
+    "registration": "Registration"
+  },
+  "participation": {
+    "title": "How to take part",
+    "registrationLabel": "Register (form in French)",
+    "pendingLabel": "Registration opens soon",
+    "articleFormLabel": "Choose a paper to present"
+  },
+  "sections": {
+    "practicalTitle": "Practical information",
+    "presentationsTitle": "Papers to be presented",
+    "presentationsNote": "Participants selected these papers when registering. The order of talks is still to be confirmed.",
+    "presentationsEmpty": "No papers have been announced yet.",
+    "organizersTitle": "Organisers",
+    "presentationsRefreshLabel": "Refresh list"
+  },
+  "sessions": {
+    "scientia": "ScientIA and the use of AI in research",
+    "cognition": "LLM agents as cognitive prostheses",
+    "collectif-a": "Modelling social and collective behaviour with LLM agents",
+    "collectif-b": "Modelling social and collective behaviour with LLM agents (continued)"
+  },
+  "breaks": {
+    "coffee": "Coffee break",
+    "lunch": "Lunch"
+  },
+  "partners": {
+    "IXXI": "Rhône-Alpes Institute for Complex Systems",
+    "CSS/France": "French chapter of the Complex Systems Society"
+  }
+}

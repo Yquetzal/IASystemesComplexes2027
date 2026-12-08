@@ -1,0 +1,3 @@
+- **Registration is free.** We ask everyone to contribute. Ideally, bring a published paper you find particularly interesting and did not co-author. Choose from the [suggested papers](articles.html) or propose your own reading.
+- **Other ways to contribute.** You can also present your own research or analyse how researchers use AI in complex systems science.
+- **Time for discussion.** The [provisional programme](programme.html) gives the format and discussion time for each session.
