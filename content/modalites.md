@@ -1,3 +1,3 @@
-- **Une participation gratuite et active.** Nous vous invitons à présenter un article publié qui vous paraît particulièrement intéressant et auquel vous n’avez pas contribué.
+- **Une participation gratuite et active.** Nous vous invitons à présenter un article publié qui vous paraît particulièrement intéressant et auquel vous n’avez pas contribué. Vous pouvez choisir parmi les [articles proposés](articles.html) ou suggérer un autre texte.
 - **Plusieurs formes de contribution.** Il est aussi possible de présenter un travail personnel ou une analyse du recours aux outils d’IA dans la recherche sur les systèmes complexes.
 - **Des échanges autour des présentations.** Le [programme provisoire](programme.html) précise le format et le temps de discussion prévus pour chaque session.
