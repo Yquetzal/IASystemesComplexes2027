@@ -1,3 +1,3 @@
-- **Une participation gratuite et active.** Chaque personne est invitée à préparer une contribution, de préférence la présentation d’un article publié qu'il considère particulièrement intéressant et dont il n'est pas l'auteur.
+- **Une participation gratuite et active.** Nous vous invitons à présenter un article publié qui vous paraît particulièrement intéressant et auquel vous n’avez pas contribué.
 - **Plusieurs formes de contribution.** Il est aussi possible de présenter un travail personnel ou une analyse du recours aux outils d’IA dans la recherche sur les systèmes complexes.
-- **Des échanges autour des présentations.** Les temps de discussion font partie du programme. Les modalités détaillées figurent sur la page du programme provisoire.
+- **Des échanges autour des présentations.** Le [programme provisoire](programme.html) précise le format et le temps de discussion prévus pour chaque session.
