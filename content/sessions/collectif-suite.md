@@ -1,3 +1,3 @@
-Suite des présentations et discussions : **trois créneaux de 30 minutes**, selon le même format que la première partie de l’après-midi.
+### Format des échanges
 
-Chaque créneau associe deux articles, ou un travail personnel et un article. La répartition des interventions reste à préciser.
+Interventions d'environ 20 minutes, questions comprises. Chaque intervention s’appuie sur un article publié, ou une prépublication en lien avec le thème.
