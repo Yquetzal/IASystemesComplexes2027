@@ -1,5 +1,7 @@
 ## Une journée sur l’IA et les systèmes complexes
 
-Les outils d’intelligence artificielle occupent une place croissante dans nos pratiques de recherche. Cette journée propose d’en discuter à partir de travaux concrets et de lectures partagées : usage de l’IA comme outil scientifique, effets sur le raisonnement et modèles des comportements sociaux et collectifs.
+Cette journée propose de discuter des liens entre IA et systèmes complexes, selon plusieurs angles complémentaires : usage de l’IA comme outil scientifique, effets sur le raisonnement et modèles des comportements sociaux et collectifs.
 
-Les échanges prendront la forme de présentations courtes, de discussions et d’une table ronde.
+Une originalité de la journée est de proposer aux participants de présenter des travaux de la littérature qu'ils n'ont pas eux-même écrits mais qu'ils apprécient, avec pour objectif de construire une vision commune de l'état de l'art de ce domaine. Des présentations courtes de travaux en cours ou publiés des auteurs sont aussi les bienvenues.
+
+Les échanges prendront également la forme de discussions et d’une table ronde.
