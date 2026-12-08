@@ -1,5 +1,5 @@
 ### Quand ?
-**Lundi 3 mai 2027**, de 9h00 à 17h30, selon le programme provisoire.
+**Lundi 14 Juin 2027**, de 9h00 à 17h30, selon le programme provisoire.
 
 ### Où ?
 À **Lyon**. Le lieu précis sera communiqué après confirmation.
