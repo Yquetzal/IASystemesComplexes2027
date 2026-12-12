@@ -1,4 +1,4 @@
-# IA et systèmes complexes — Lyon, 14 juin 2027
+# IA et systèmes complexes — Lyon, 15 juin 2027
 
 [English guide](README.en.md)
 

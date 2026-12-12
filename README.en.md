@@ -1,4 +1,4 @@
-# AI and Complex Systems Workshop · Lyon, 14 June 2027
+# AI and Complex Systems Workshop · Lyon, 15 June 2027
 
 [Guide en français](README.md)
 
